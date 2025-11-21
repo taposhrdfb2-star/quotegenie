@@ -1,0 +1,5 @@
+{
+  "name": "QuoteGenie - Bulk Social Media Creator",
+  "description": "A powerful tool to generate bulk social media quote images using AI. Upload backgrounds, generate text with Gemini, and export visually stunning posts in seconds.",
+  "requestFramePermissions": []
+}
